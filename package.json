@@ -1,0 +1,9 @@
+{
+  "name": "zyx-gen",
+  "version": "1.0.0",
+  "description": "Zyx Gen - terminal-style Discord vanity and username availability checker",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "undici": "^6.19.8" }
+}
